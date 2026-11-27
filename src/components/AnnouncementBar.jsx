@@ -4,7 +4,7 @@ const items = [
   ["truck", "Free Delivery on Orders Above ₹5,000"],
   ["shield", "Trusted by 10,000+ Farmers"],
   ["award", "High-Quality Animal Nutrition"],
-  ["phone", "+91 00000 00000"],
+  ["phone", "+91 9771784371"],
 ];
 
 export default function AnnouncementBar() {

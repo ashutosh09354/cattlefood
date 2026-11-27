@@ -86,7 +86,7 @@ export default function Contact() {
           </div>
           <h3>Toll-Free Helpline</h3>
           <p>Direct assistance from 8:00 AM to 8:00 PM, Monday through Saturday.</p>
-          <a href="tel:+910000000000">+91 00000 00000</a>
+          <a href="tel:+919771784371">+91 9771784371</a>
         </div>
 
         <div className="ct-card">

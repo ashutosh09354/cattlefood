@@ -13,6 +13,7 @@ export default function Footer() {
               <span className="ft-brand-name">Cattle <em>Feed</em></span>
             </Link>
             <p className="ft-brand-tag">Premium animal nutrition<br />for Indian farmers.</p>
+            <p style={{ fontSize: "12px", color: "#D4B8A0", marginTop: "8px", fontWeight: 600 }}>A brand of AGRIAGROW PRIVATE LIMITED</p>
           </div>
 
           <div className="ft-divider-col" aria-hidden="true" />
@@ -33,26 +34,24 @@ export default function Footer() {
             <h4 className="ft-col-head">Support</h4>
             <ul>
               <li><a href="#faq"><span>&rsaquo;</span>FAQs</a></li>
-              <li><Link to="/contact"><span>&rsaquo;</span>Shipping &amp; Delivery</Link></li>
-              <li><Link to="/contact"><span>&rsaquo;</span>Returns &amp; Refunds</Link></li>
-              <li><Link to="/about"><span>&rsaquo;</span>Privacy Policy</Link></li>
+              <li><Link to="/privacy"><span>&rsaquo;</span>Privacy Center</Link></li>
             </ul>
           </div>
 
           {/* Col 4 — Get in Touch */}
           <div className="ft-contact">
             <h4 className="ft-col-head">Get in Touch</h4>
-            <a href="tel:+910000000000" className="ft-contact-row">
+            <a href="tel:+919771784371" className="ft-contact-row">
               <Icon name="phone" size={15} />
-              <span>+91 00000 00000</span>
+              <span>+91 9771784371</span>
             </a>
             <a href="mailto:care@cattlefeed.example" className="ft-contact-row">
               <Icon name="mail" size={15} />
-              <span>care@cattlefeed.example</span>
+              <span>agriagrowteam@gmail.com</span>
             </a>
             <div className="ft-contact-row">
               <Icon name="mapPin" size={15} />
-              <span>India</span>
+              <span>2/3 At- Raja Bangla, Hazaribagh, Hazaribagh, Hazaribag- 825301, Jharkhand</span>
             </div>
           </div>
 
@@ -79,7 +78,7 @@ export default function Footer() {
 
         {/* Bottom bar */}
         <div className="ft-bottom">
-          <p>© 2026 Cattle Feed. All rights reserved.</p>
+          <p>© 2026 AGRIAGROW PRIVATE LIMITED. All rights reserved.</p>
         </div>
       </div>
     </footer>

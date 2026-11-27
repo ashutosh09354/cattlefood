@@ -13,6 +13,17 @@ import MyAccount from "./pages/MyAccount.jsx";
 import Wishlist from "./pages/Wishlist.jsx";
 import About from "./pages/About.jsx";
 import Contact from "./pages/Contact.jsx";
+import PrivacyCenter from "./pages/PrivacyCenter.jsx";
+import Terms from "./pages/Terms.jsx";
+import PrivacyPolicy from "./pages/PrivacyPolicy.jsx";
+import ShippingPolicy from "./pages/ShippingPolicy.jsx";
+import ReturnRefundPolicy from "./pages/ReturnRefundPolicy.jsx";
+import CancellationPolicy from "./pages/CancellationPolicy.jsx";
+import Disclaimer from "./pages/Disclaimer.jsx";
+import CookiePolicy from "./pages/CookiePolicy.jsx";
+import GrievancePolicy from "./pages/GrievancePolicy.jsx";
+import ProductQualityPolicy from "./pages/ProductQualityPolicy.jsx";
+import CompanyInformation from "./pages/CompanyInformation.jsx";
 import NotFound from "./pages/NotFound.jsx";
 
 export default function App() {
@@ -31,6 +42,17 @@ export default function App() {
         <Route path="wishlist" element={<Wishlist />} />
         <Route path="about" element={<About />} />
         <Route path="contact" element={<Contact />} />
+        <Route path="privacy" element={<PrivacyCenter />} />
+        <Route path="privacy/policy" element={<PrivacyPolicy />} />
+        <Route path="shipping-delivery" element={<ShippingPolicy />} />
+        <Route path="returns-refunds" element={<ReturnRefundPolicy />} />
+        <Route path="cancellation-policy" element={<CancellationPolicy />} />
+        <Route path="disclaimer" element={<Disclaimer />} />
+        <Route path="cookie-policy" element={<CookiePolicy />} />
+        <Route path="grievance-redressal" element={<GrievancePolicy />} />
+        <Route path="product-quality-liability" element={<ProductQualityPolicy />} />
+        <Route path="company-information" element={<CompanyInformation />} />
+        <Route path="terms" element={<Terms />} />
         <Route path="*" element={<NotFound />} />
       </Route>
     </Routes>
