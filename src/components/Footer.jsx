@@ -10,7 +10,7 @@ export default function Footer() {
           {/* Col 1 — Brand */}
           <div className="ft-brand">
             <Link to="/" className="ft-brand-logo">
-              <span className="ft-brand-name">Cattle <em>Feed</em></span>
+              <span className="ft-brand-name">AgriAgrow<em>Feed</em></span>
             </Link>
             <p className="ft-brand-tag">Premium animal nutrition<br />for Indian farmers.</p>
             <p style={{ fontSize: "12px", color: "#D4B8A0", marginTop: "8px", fontWeight: 600 }}>A brand of AGRIAGROW PRIVATE LIMITED</p>

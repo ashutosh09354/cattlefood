@@ -15,7 +15,7 @@ export default function Header() {
   return (
     <header>
       <div className="nav">
-        <Link to="/"><img src="/assets/logo/logo.jpg" alt="Cattle Feed logo" /></Link>
+        <Link to="/"><img src="/assets/logo/logo.jpg" alt="AgriAgrowFeed logo" /></Link>
         <nav className={`links${open ? " open" : ""}`} onClick={() => setOpen(false)}>
           <NavLink to="/" end className={active}>Home</NavLink>
           <div className="dd">

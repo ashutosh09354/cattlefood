@@ -10,7 +10,7 @@ export default function Newsletter() {
   const submit = (e) => {
     e.preventDefault();
     if (/^\S+@\S+\.\S+$/.test(email)) {
-      toast("Thank you for subscribing to Cattle Feed updates!");
+      toast("Thank you for subscribing to AgriAgrowFeed updates!");
       setEmail("");
     } else {
       toast("Please enter a valid email address");

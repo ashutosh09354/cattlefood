@@ -38,7 +38,7 @@ export default function Contact() {
     setSubmitting(true);
     setTimeout(() => {
       setSubmitting(false);
-      toast("Thank you! Your message has been sent to our veterinary team.");
+      toast("Thank you! Your enquiry has been received.");
       setF({
         name: "",
         phone: "",
@@ -53,8 +53,8 @@ export default function Contact() {
   return (
     <div className="ct-page">
       <SEO
-        title="Contact Us - Cattle Feed Advisory & Farmer Support"
-        description="Get in touch with Cattle Feed. Speak to certified animal nutritionists, request bulk delivery quotes, or get personalized feed ration planning for your herd."
+        title="Contact Us - AGRIAGROW PRIVATE LIMITED"
+        description="Contact AGRIAGROW PRIVATE LIMITED for product, order, delivery and business enquiries."
       />
 
       {/* Breadcrumb Navigation */}
@@ -68,13 +68,13 @@ export default function Contact() {
       <div className="ct-hero">
         <div className="ab-badge">
           <Icon name="phone" size={15} />
-          <span>Farmer Helpline & Veterinary Consultation</span>
+          <span>AGRIAGROW PRIVATE LIMITED Customer Support</span>
         </div>
         <h1>
-          We're Here to Support <span>Your Farm's Growth</span>
+          Contact <span>AGRIAGROW PRIVATE LIMITED</span>
         </h1>
         <p className="ct-hero-sub">
-          Have questions about maximizing milk fat percentage, transitioning feed rations, or placing bulk cooperative orders? Our certified feed specialists and veterinary team are ready to assist.
+          We welcome enquiries from customers, farmers, retailers, distributors, dealers and business partners. Contact us about animal feed, product details, orders, delivery and support.
         </p>
       </div>
 
@@ -84,8 +84,8 @@ export default function Contact() {
           <div className="ct-card-icon">
             <Icon name="phone" size={22} />
           </div>
-          <h3>Toll-Free Helpline</h3>
-          <p>Direct assistance from 8:00 AM to 8:00 PM, Monday through Saturday.</p>
+          <h3>Customer Support Phone</h3>
+          <p>Call AGRIAGROW PRIVATE LIMITED for customer and business enquiries.</p>
           <a href="tel:+919771784371">+91 9771784371</a>
         </div>
 
@@ -93,29 +93,25 @@ export default function Contact() {
           <div className="ct-card-icon">
             <Icon name="mail" size={22} />
           </div>
-          <h3>Email Advisory</h3>
-          <p>Send herd details and queries. Average nutritionist reply in under 2 hours.</p>
-          <a href="mailto:care@cattlefeed.example">care@cattlefeed.example</a>
+          <h3>Email</h3>
+          <p>Send your questions and enquiries to our support team.</p>
+          <a href="mailto:agriagrowteam@gmail.com">agriagrowteam@gmail.com</a>
         </div>
 
         <div className="ct-card">
           <div className="ct-card-icon">
             <Icon name="users" size={22} />
           </div>
-          <h3>WhatsApp Support</h3>
-          <p>Instant dispatch tracking, feed schedule charts, and bulk inquiries.</p>
-          <a href="https://wa.me/910000000000" target="_blank" rel="noopener noreferrer">
-            Chat on WhatsApp &rarr;
-          </a>
+          <h3>For Enquiries Regarding</h3>
+          <p>Animal feed, cattle feed, animal nutrition products, pricing, bulk orders, dealer and distributor opportunities, product quality, complaints, orders and delivery.</p>
         </div>
 
         <div className="ct-card">
           <div className="ct-card-icon">
             <Icon name="mapPin" size={22} />
           </div>
-          <h3>Central Mill & Lab</h3>
-          <p>Plot 42, Agro-Industrial Estate, GT Road, Karnal, Haryana - 132001</p>
-          <span style={{ fontSize: 13, fontWeight: 700, color: "var(--brown)" }}>Open Mon - Sat</span>
+          <h3>Registered Office</h3>
+          <p>2/3, At- Raja Bangla, Hazaribagh, Hazaribagh, Hazaribag – 825301, Jharkhand, India.</p>
         </div>
       </section>
 
@@ -225,54 +221,16 @@ export default function Contact() {
         {/* Right Info Column */}
         <div className="ct-info-col">
           <div className="ct-info-card warm">
-            <h3>
-              <Icon name="shield" size={20} /> Free Veterinary Ration Planning
-            </h3>
-            <p>
-              Unsure which feed matches your cows or buffaloes? Provide your herd size, breed, and current lactation stage. Our veterinary nutritionists will provide a personalized feeding chart to optimize input cost per liter.
-            </p>
-            <div style={{ display: "flex", gap: 10, alignItems: "center", fontSize: 13, fontWeight: 700, color: "var(--orange)" }}>
-              <Icon name="check" size={16} /> Tailored to regional fodder availability
-            </div>
+            <h3><Icon name="shield" size={20} /> Company Information</h3>
+            <p><strong>AGRIAGROW PRIVATE LIMITED</strong></p>
+            <p>Registered Office: 2/3, At- Raja Bangla, Hazaribagh, Hazaribagh, Hazaribag – 825301, Jharkhand, India.</p>
+            <p>Customer Support: +91 9771784371</p>
+            <p>Email: agriagrowteam@gmail.com</p>
           </div>
 
           <div className="ct-info-card">
-            <h3>
-              <Icon name="truck" size={20} /> Regional Distribution Hubs
-            </h3>
-            <p>
-              We operate strategically positioned fulfillment centers to guarantee prompt, dry, and damage-free farm gate delivery.
-            </p>
-            <div className="ct-hubs">
-              <div className="ct-hub">
-                <b>North India Hub</b>
-                <small>Karnal, Haryana</small>
-              </div>
-              <div className="ct-hub">
-                <b>Western India Hub</b>
-                <small>Anand, Gujarat</small>
-              </div>
-              <div className="ct-hub">
-                <b>Eastern India Hub</b>
-                <small>Patna, Bihar</small>
-              </div>
-              <div className="ct-hub">
-                <b>Central India Hub</b>
-                <small>Indore, Madhya Pradesh</small>
-              </div>
-            </div>
-          </div>
-
-          <div className="ct-info-card">
-            <h3>
-              <Icon name="award" size={20} /> Bulk Cooperative Discounts
-            </h3>
-            <p>
-              Orders of 50 bags (2.5 tonnes) or more qualify for tiered pricing, scheduled monthly deliveries, and direct lab test certificates per batch.
-            </p>
-            <Link to="/shop" style={{ fontSize: 13, fontWeight: 700, color: "var(--orange)", display: "inline-flex", alignItems: "center", gap: 4 }}>
-              View Complete Product Catalogue &rarr;
-            </Link>
+            <h3><Icon name="users" size={20} /> Business Enquiries</h3>
+            <p>Contact us about product pricing, bulk orders, dealer and distributor opportunities, product quality, complaints, orders and delivery support.</p>
           </div>
         </div>
       </div>
@@ -291,7 +249,7 @@ export default function Contact() {
               <Icon name="helpCircle" size={18} /> How quickly will my feed be delivered?
             </h4>
             <p>
-              Most farm and village orders are dispatched within 24 hours from your nearest regional warehouse and arrive within 2 to 4 business days.
+              Delivery availability and estimated timelines are confirmed during order placement and may vary by location and product availability.
             </p>
           </div>
 
@@ -300,7 +258,7 @@ export default function Contact() {
               <Icon name="helpCircle" size={18} /> How should I transition animals to this feed?
             </h4>
             <p>
-              Gradually mix 25% Cattle Feed with 75% existing ration for days 1-3, 50% for days 4-6, and 100% by day 8 to allow rumen microflora to adapt smoothly.
+              Follow the feeding instructions provided on the applicable product label. For specialised nutritional requirements, consult a qualified veterinarian or animal nutritionist.
             </p>
           </div>
 
@@ -309,7 +267,7 @@ export default function Contact() {
               <Icon name="helpCircle" size={18} /> What payment methods are accepted?
             </h4>
             <p>
-              We support Cash on Delivery (COD), UPI (Google Pay, PhonePe, Paytm), Net Banking, and Bank Transfer for bulk cooperative purchases.
+              Available payment methods are shown during checkout or communicated before order confirmation.
             </p>
           </div>
 
@@ -318,7 +276,7 @@ export default function Contact() {
               <Icon name="helpCircle" size={18} /> How do I become an authorized local dealer?
             </h4>
             <p>
-              Select "Dealership / Rural Distributor Application" in the contact form or call our helpline directly. Our regional team will contact you within 48 hours.
+              Select "Dealership / Rural Distributor Application" in the contact form or contact us at +91 9771784371 or agriagrowteam@gmail.com.
             </p>
           </div>
         </div>
