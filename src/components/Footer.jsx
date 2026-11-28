@@ -55,24 +55,8 @@ export default function Footer() {
             </div>
           </div>
 
-          {/* Col 5 — Follow Us */}
-          <div className="ft-social">
-            <h4 className="ft-col-head">Follow Us</h4>
-            <div className="ft-social-row">
-              <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" aria-label="YouTube">
-                <Icon name="youtube" size={17} />
-              </a>
-              <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
-                <Icon name="instagram" size={17} />
-              </a>
-              <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
-                <Icon name="facebook" size={17} />
-              </a>
-              <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
-                <Icon name="linkedin" size={17} />
-              </a>
-            </div>
-          </div>
+          
+          
 
         </div>
 
